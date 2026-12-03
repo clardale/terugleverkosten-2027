@@ -1,0 +1,101 @@
+[
+ {
+  "leverancier": "Budget Thuis",
+  "soort": "geen",
+  "netto_cent_per_kwh": "",
+  "rekenvoorbeeld": "",
+  "citaat": "Geen zorgen: je ontvangt nog steeds een terugleververgoeding voor de stroom die je teruglevert aan het net.",
+  "bron_url": "https://www.budgetthuis.nl/energie/klantenservice/groene-stroom/terugleveren-salderen",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "Eneco",
+  "soort": "voorbeeld",
+  "netto_cent_per_kwh": 1.19,
+  "rekenvoorbeeld": "een terugleververgoeding van € 0,05058 min terugleverkosten van € 0,03865 per kWh (peildatum 25 februari 2026)",
+  "citaat": "Deze bedragen zijn bedoeld ter illustratie en kunnen later veranderen.",
+  "bron_url": "https://www.eneco.nl/klantenservice/einde-salderen/rekenvoorbeelden/",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "Energiedirect",
+  "soort": "regel",
+  "netto_cent_per_kwh": 0.25,
+  "rekenvoorbeeld": "",
+  "citaat": "Vanaf 1 januari 2027 betaal je terugleverkosten per kWh die je teruglevert. Ze zijn altijd € 0,0025 per kWh lager dan je terugleververgoeding.",
+  "bron_url": "https://www.energiedirect.nl/klantenservice/contract/terugleverkosten",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "ENGIE",
+  "soort": "voorbeeld",
+  "netto_cent_per_kwh": 1.0,
+  "rekenvoorbeeld": "een terugleververgoeding van € 0,12 min terugleverkosten van € 0,11 per kWh, in hele centen",
+  "citaat": "Deze tarieven zijn indicatief en gebaseerd op huidige contracten van ENGIE-klanten",
+  "bron_url": "https://www.engie.nl/afschaffing-salderingsregeling",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "Essent",
+  "soort": "regel",
+  "netto_cent_per_kwh": 0.25,
+  "rekenvoorbeeld": "",
+  "citaat": "Vanaf 1 januari 2027 werken we niet meer met schalen. Je betaalt dan terugleverkosten per kWh die je teruglevert. Deze kosten zijn altijd € 0,0025 per kWh lager dan je terugleververgoeding.",
+  "bron_url": "https://www.essent.nl/klantenservice/contract/terugleverkosten",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "Frank Energie",
+  "soort": "dynamisch",
+  "netto_cent_per_kwh": "",
+  "rekenvoorbeeld": "",
+  "citaat": "De vergoeding voor teruggeleverde stroom volgt de marktprijs van het betreffende uur of kwartier.",
+  "bron_url": "https://www.frankenergie.nl/nl/kennisbank/dynamisch-energiecontract/dynamisch-energie-contract-terugleveren",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "Greenchoice",
+  "soort": "geen",
+  "netto_cent_per_kwh": "",
+  "rekenvoorbeeld": "",
+  "citaat": "Die kosten blijven bestaan. Maar omdat salderen stopt, worden deze kosten in 2027 opnieuw bekeken en aangepast aan de nieuwe situatie.",
+  "bron_url": "https://www.greenchoice.nl/zonnepanelen/salderen/regeling-2027/",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "Oxxio",
+  "soort": "geen",
+  "netto_cent_per_kwh": "",
+  "rekenvoorbeeld": "",
+  "citaat": "Je persoonlijke tarieven en kosten vind je altijd terug in de Oxxio App of in Mijn Oxxio.",
+  "bron_url": "https://www.oxxio.nl/klantenservice/terugleverkosten/",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "Pure Energie",
+  "soort": "geen",
+  "netto_cent_per_kwh": "",
+  "rekenvoorbeeld": "",
+  "citaat": "De starthoogte van de netto terugleververgoeding staat vermeld op het energiecontract",
+  "bron_url": "https://pure-energie.nl/assets/Uploads/Documenten/Voorwaarden/teruglevering-voorwaarden/",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "Vattenfall",
+  "soort": "geen",
+  "netto_cent_per_kwh": "",
+  "rekenvoorbeeld": "",
+  "citaat": "Als het salderen stopt, gaan we deze kosten berekenen per kWh die je teruglevert.",
+  "bron_url": "https://www.vattenfall.nl/zonnepanelen/terugleververgoeding/",
+  "stand": "1 december 2026"
+ },
+ {
+  "leverancier": "Zonneplan",
+  "soort": "dynamisch",
+  "netto_cent_per_kwh": "",
+  "rekenvoorbeeld": "",
+  "citaat": "Bij Zonneplan Energie ontvang je voor teruggeleverde stroom de dynamische stroomprijs die op dat moment geldt.",
+  "bron_url": "https://www.zonneplan.nl/salderingsregeling/terugleververgoeding-vanaf-2027",
+  "stand": "1 december 2026"
+ }
+]
